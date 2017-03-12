@@ -9,3 +9,4 @@ Goal:
 1. single color
 2. RGB 
 3. RGBW
+4. support zones (lifx V3 lamps)
